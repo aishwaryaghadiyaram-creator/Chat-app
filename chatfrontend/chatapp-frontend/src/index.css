@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e5ddd5;
+}
+
+/* MAIN CONTAINER */
+.wa-container {
+  width: 380px;
+  height: 600px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  background: #efeae2;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+.wa-header {
+  background: #075e54;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* CHAT AREA */
+.wa-body {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* MESSAGE BUBBLES */
+.wa-msg {
+  max-width: 70%;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+/* MY MESSAGE (RIGHT SIDE GREEN) */
+.me {
+  background: #dcf8c6;
+  align-self: flex-end;
+  text-align: right;
+}
+
+/* OTHER MESSAGE (LEFT SIDE WHITE) */
+.other {
+  background: white;
+  align-self: flex-start;
+  text-align: left;
+}
+
+/* INPUT BOX */
+.wa-input {
+  display: flex;
+  padding: 10px;
+  background: #f0f0f0;
+}
+
+.wa-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+}
+
+.wa-input button {
+  margin-left: 10px;
+  background: #075e54;
+  color: white;
+  border: none;
+  width: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.wa-msg {
+  max-width: 70%;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.me {
+  background: #dcf8c6;   /* GREEN */
+  align-self: flex-end;
+}
+
+.other {
+  background: white;     /* WHITE */
+  align-self: flex-start;
+}
